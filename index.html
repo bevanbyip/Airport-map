@@ -17,10 +17,10 @@
             <meta name="viewport" content="width=device-width,
                 initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
             <style>
-                #map_4e384bca41f78e7c59eac54d5dc9efcd {
+                #map_fff5ca13165734f47bb0dcbc1ceb2084 {
                     position: relative;
                     width: 100.0%;
-                    height: 100.0%;
+                    height: 100.0vh;
                     left: 0.0%;
                     top: 0.0%;
                 }
@@ -55,21 +55,21 @@
     
     
 <div style="position: fixed; bottom: 50px; left: 50px; z-index:9999; font-size:14px;
-            background-color:white; padding:10px; border:2px solid grey;">
+            background-color:white; padding: 10px; border: 2px solid grey; border-radius: 5px;">
     <p><strong>Airport Categories</strong></p>
     <p><i class="fa fa-circle" style="color:blue"></i> Smart Airports</p>
     <p><i class="fa fa-circle" style="color:green"></i> Sustainable Airports</p>
     <p><i class="fa fa-circle" style="color:purple"></i> Hybrid Airports</p>
 </div>
     
-            <div class="folium-map" id="map_4e384bca41f78e7c59eac54d5dc9efcd" ></div>
+            <div class="folium-map" id="map_fff5ca13165734f47bb0dcbc1ceb2084" ></div>
         
 </body>
 <script>
     
     
-            var map_4e384bca41f78e7c59eac54d5dc9efcd = L.map(
-                "map_4e384bca41f78e7c59eac54d5dc9efcd",
+            var map_fff5ca13165734f47bb0dcbc1ceb2084 = L.map(
+                "map_fff5ca13165734f47bb0dcbc1ceb2084",
                 {
                     center: [20.0, 0.0],
                     crs: L.CRS.EPSG3857,
@@ -78,7 +78,7 @@
   "zoomControl": true,
   "preferCanvas": false,
   "worldCopyJump": true,
-  "continuousWorld": true,
+  "noWrap": false,
 }
 
                 }
@@ -88,15 +88,15 @@
 
         
     
-            var tile_layer_70b4eb45e10be00db3c4eaaefcf61787 = L.tileLayer(
-                "https://tile.openstreetmap.org/](https://tile.openstreetmap.org/){z}/{x}/{y}.png",
+            var tile_layer_529ebef8e1df26d5562ef0f2ae7f57b3 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
                 {
   "minZoom": 0,
-  "maxZoom": 20,
-  "maxNativeZoom": 20,
+  "maxZoom": 16,
+  "maxNativeZoom": 16,
   "noWrap": false,
-  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
-  "subdomains": "abcd",
+  "attribution": "Tiles \u0026copy; Esri \u0026mdash; Esri, DeLorme, NAVTEQ",
+  "subdomains": "abc",
   "detectRetina": false,
   "tms": false,
   "opacity": 1,
@@ -105,17 +105,17 @@
             );
         
     
-            tile_layer_70b4eb45e10be00db3c4eaaefcf61787.addTo(map_4e384bca41f78e7c59eac54d5dc9efcd);
+            tile_layer_529ebef8e1df26d5562ef0f2ae7f57b3.addTo(map_fff5ca13165734f47bb0dcbc1ceb2084);
         
     
-            var marker_be5aaeef59dae720291f8a0053f7d7ca = L.marker(
+            var marker_afca2b38fd830f4ee29d238a3648ebb9 = L.marker(
                 [37.4691, 126.4505],
                 {
 }
-            ).addTo(map_4e384bca41f78e7c59eac54d5dc9efcd);
+            ).addTo(map_fff5ca13165734f47bb0dcbc1ceb2084);
         
     
-            var icon_c9aae2dca2cc9cef5a478cba800f28a0 = L.AwesomeMarkers.icon(
+            var icon_a857798d2b7fb1de82d250b3c6e98aec = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -126,34 +126,34 @@
             );
         
     
-        var popup_095117358fb986eba828103e952f698a = L.popup({
+        var popup_8f9769f62d6456237fc9901246315e2b = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_a3a053a41165f690b315e44f0eda0b3d = $(`<div id="html_a3a053a41165f690b315e44f0eda0b3d" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Incheon Airport (Smart)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 1</div>         <div style="margin-bottom: 8px;"><b>Location:</b> South Korea</div>     <div style="margin-bottom: 8px;"><b>Smart Technologies:</b> IoT integration, automated immigration processes, digital wayfinding, health monitoring systems</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Implements a Smart Airport Plan including walkthrough self-service security screening, facial recognition-enabled SmartPass, home baggage drop-off, and AI robots for passenger assistance. Autonomous shuttle buses enhance intra-airport transportation.</div>     </div>     </div>`)[0];
-                popup_095117358fb986eba828103e952f698a.setContent(html_a3a053a41165f690b315e44f0eda0b3d);
+                var html_b6416130625fef9bedbc731b9cbcfa22 = $(`<div id="html_b6416130625fef9bedbc731b9cbcfa22" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Incheon Airport (Smart)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 1</div>         <div style="margin-bottom: 8px;"><b>Location:</b> South Korea</div>     <div style="margin-bottom: 8px;"><b>Smart Technologies:</b> IoT integration, automated immigration processes, digital wayfinding, health monitoring systems</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Implements a Smart Airport Plan including walkthrough self-service security screening, facial recognition-enabled SmartPass, home baggage drop-off, and AI robots for passenger assistance. Autonomous shuttle buses enhance intra-airport transportation.</div>     </div>     </div>`)[0];
+                popup_8f9769f62d6456237fc9901246315e2b.setContent(html_b6416130625fef9bedbc731b9cbcfa22);
             
         
 
-        marker_be5aaeef59dae720291f8a0053f7d7ca.bindPopup(popup_095117358fb986eba828103e952f698a)
+        marker_afca2b38fd830f4ee29d238a3648ebb9.bindPopup(popup_8f9769f62d6456237fc9901246315e2b)
         ;
 
         
     
     
-                marker_be5aaeef59dae720291f8a0053f7d7ca.setIcon(icon_c9aae2dca2cc9cef5a478cba800f28a0);
+                marker_afca2b38fd830f4ee29d238a3648ebb9.setIcon(icon_a857798d2b7fb1de82d250b3c6e98aec);
             
     
-            var marker_de5107ef9559c6a36e3dcd65f076c26f = L.marker(
+            var marker_107ccff79cbfe4853dadb48d0d82a97a = L.marker(
                 [22.308, 113.9146],
                 {
 }
-            ).addTo(map_4e384bca41f78e7c59eac54d5dc9efcd);
+            ).addTo(map_fff5ca13165734f47bb0dcbc1ceb2084);
         
     
-            var icon_15718f429a0629c8e1c7a99dcebd948f = L.AwesomeMarkers.icon(
+            var icon_34715ec5895eb15bd17988ce27218288 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -164,34 +164,34 @@
             );
         
     
-        var popup_280cdcf1c5c164a7bc3020ad991356ee = L.popup({
+        var popup_fc84909e92ba0271a3c6acb5370915a2 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_866632723d08c1038af6b8a0ecb91b51 = $(`<div id="html_866632723d08c1038af6b8a0ecb91b51" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Hong Kong International Airport (Smart)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 2</div>         <div style="margin-bottom: 8px;"><b>Location:</b> Hong Kong</div>     <div style="margin-bottom: 8px;"><b>Smart Technologies:</b> Automated check-in kiosks, smart baggage handling, AI-driven customer service</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Utilizes biometric solutions like Flight Token Travel for seamless check-in and boarding, smart security screening with CT-based X-ray technology, and IoT-augmented airfield service systems for efficient baggage handling.</div>     </div>     </div>`)[0];
-                popup_280cdcf1c5c164a7bc3020ad991356ee.setContent(html_866632723d08c1038af6b8a0ecb91b51);
+                var html_505a4b63f8ae71974a153575c55fa206 = $(`<div id="html_505a4b63f8ae71974a153575c55fa206" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Hong Kong International Airport (Smart)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 2</div>         <div style="margin-bottom: 8px;"><b>Location:</b> Hong Kong</div>     <div style="margin-bottom: 8px;"><b>Smart Technologies:</b> Automated check-in kiosks, smart baggage handling, AI-driven customer service</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Utilizes biometric solutions like Flight Token Travel for seamless check-in and boarding, smart security screening with CT-based X-ray technology, and IoT-augmented airfield service systems for efficient baggage handling.</div>     </div>     </div>`)[0];
+                popup_fc84909e92ba0271a3c6acb5370915a2.setContent(html_505a4b63f8ae71974a153575c55fa206);
             
         
 
-        marker_de5107ef9559c6a36e3dcd65f076c26f.bindPopup(popup_280cdcf1c5c164a7bc3020ad991356ee)
+        marker_107ccff79cbfe4853dadb48d0d82a97a.bindPopup(popup_fc84909e92ba0271a3c6acb5370915a2)
         ;
 
         
     
     
-                marker_de5107ef9559c6a36e3dcd65f076c26f.setIcon(icon_15718f429a0629c8e1c7a99dcebd948f);
+                marker_107ccff79cbfe4853dadb48d0d82a97a.setIcon(icon_34715ec5895eb15bd17988ce27218288);
             
     
-            var marker_ac7893e874c40bc7ce669f1f88bd4c0d = L.marker(
+            var marker_fc08a3f92df5cb3a1abea18f19514a10 = L.marker(
                 [52.3086, 4.7639],
                 {
 }
-            ).addTo(map_4e384bca41f78e7c59eac54d5dc9efcd);
+            ).addTo(map_fff5ca13165734f47bb0dcbc1ceb2084);
         
     
-            var icon_09c270a063f6bd70a43d31a9a7787651 = L.AwesomeMarkers.icon(
+            var icon_62ac26c5da317057c8cc5049c56c943c = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -202,34 +202,34 @@
             );
         
     
-        var popup_3d0484c34c5cd887d01623bae3db8574 = L.popup({
+        var popup_4dacc3cd05d2c0bf31f1f13a921c8c9e = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_bcdd629c4a5b25cbba46459ef8aaf8c1 = $(`<div id="html_bcdd629c4a5b25cbba46459ef8aaf8c1" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Amsterdam Schiphol Airport (Smart)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 3</div>         <div style="margin-bottom: 8px;"><b>Location:</b> Netherlands</div>     <div style="margin-bottom: 8px;"><b>Smart Technologies:</b> Smart grid technology, intelligent lighting systems, automated baggage handling</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Examines time slot reservations for check-in and security to optimize passenger flow. Deploys IoT networks for real-time operational insights and uses collaborative robots (COBOTs) for automating baggage hall tasks.</div>     </div>     </div>`)[0];
-                popup_3d0484c34c5cd887d01623bae3db8574.setContent(html_bcdd629c4a5b25cbba46459ef8aaf8c1);
+                var html_91c43ccee368a3a833075504c0f683a7 = $(`<div id="html_91c43ccee368a3a833075504c0f683a7" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Amsterdam Schiphol Airport (Smart)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 3</div>         <div style="margin-bottom: 8px;"><b>Location:</b> Netherlands</div>     <div style="margin-bottom: 8px;"><b>Smart Technologies:</b> Smart grid technology, intelligent lighting systems, automated baggage handling</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Examines time slot reservations for check-in and security to optimize passenger flow. Deploys IoT networks for real-time operational insights and uses collaborative robots (COBOTs) for automating baggage hall tasks.</div>     </div>     </div>`)[0];
+                popup_4dacc3cd05d2c0bf31f1f13a921c8c9e.setContent(html_91c43ccee368a3a833075504c0f683a7);
             
         
 
-        marker_ac7893e874c40bc7ce669f1f88bd4c0d.bindPopup(popup_3d0484c34c5cd887d01623bae3db8574)
+        marker_fc08a3f92df5cb3a1abea18f19514a10.bindPopup(popup_4dacc3cd05d2c0bf31f1f13a921c8c9e)
         ;
 
         
     
     
-                marker_ac7893e874c40bc7ce669f1f88bd4c0d.setIcon(icon_09c270a063f6bd70a43d31a9a7787651);
+                marker_fc08a3f92df5cb3a1abea18f19514a10.setIcon(icon_62ac26c5da317057c8cc5049c56c943c);
             
     
-            var marker_266bb5d1e385d43b75594fcc4ce69de1 = L.marker(
+            var marker_5f52ca95e59e927011606ff2d0040a8b = L.marker(
                 [25.2731, 51.6081],
                 {
 }
-            ).addTo(map_4e384bca41f78e7c59eac54d5dc9efcd);
+            ).addTo(map_fff5ca13165734f47bb0dcbc1ceb2084);
         
     
-            var icon_74089159d18af117fc24c9486987fa1f = L.AwesomeMarkers.icon(
+            var icon_ab7d793279ad7d9b01a752bf876bb685 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -240,34 +240,34 @@
             );
         
     
-        var popup_eab7f6b36e6d3404946b4ff8f4893b84 = L.popup({
+        var popup_986893e6d865ab047cfd262c46e1f749 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_6527c1d3d82b2154714cf79ab4e327de = $(`<div id="html_6527c1d3d82b2154714cf79ab4e327de" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Hamad International Airport (Smart)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 4</div>         <div style="margin-bottom: 8px;"><b>Location:</b> Qatar</div>     <div style="margin-bottom: 8px;"><b>Smart Technologies:</b> Biometric authentication, automated baggage handling, AI-driven customer service</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Features a fully automated baggage handling system with real-time tracking. AI-powered chatbots provide multilingual customer support, catering to diverse travelers.</div>     </div>     </div>`)[0];
-                popup_eab7f6b36e6d3404946b4ff8f4893b84.setContent(html_6527c1d3d82b2154714cf79ab4e327de);
+                var html_dd55ce9aff6e7d2594f42de7d4dea9aa = $(`<div id="html_dd55ce9aff6e7d2594f42de7d4dea9aa" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Hamad International Airport (Smart)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 4</div>         <div style="margin-bottom: 8px;"><b>Location:</b> Qatar</div>     <div style="margin-bottom: 8px;"><b>Smart Technologies:</b> Biometric authentication, automated baggage handling, AI-driven customer service</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Features a fully automated baggage handling system with real-time tracking. AI-powered chatbots provide multilingual customer support, catering to diverse travelers.</div>     </div>     </div>`)[0];
+                popup_986893e6d865ab047cfd262c46e1f749.setContent(html_dd55ce9aff6e7d2594f42de7d4dea9aa);
             
         
 
-        marker_266bb5d1e385d43b75594fcc4ce69de1.bindPopup(popup_eab7f6b36e6d3404946b4ff8f4893b84)
+        marker_5f52ca95e59e927011606ff2d0040a8b.bindPopup(popup_986893e6d865ab047cfd262c46e1f749)
         ;
 
         
     
     
-                marker_266bb5d1e385d43b75594fcc4ce69de1.setIcon(icon_74089159d18af117fc24c9486987fa1f);
+                marker_5f52ca95e59e927011606ff2d0040a8b.setIcon(icon_ab7d793279ad7d9b01a752bf876bb685);
             
     
-            var marker_558721036b97702c5ffe4eba6cdcc082 = L.marker(
+            var marker_d0a22fdc7f8cce56ac1cf0ae7ecadf90 = L.marker(
                 [35.5494, 139.7798],
                 {
 }
-            ).addTo(map_4e384bca41f78e7c59eac54d5dc9efcd);
+            ).addTo(map_fff5ca13165734f47bb0dcbc1ceb2084);
         
     
-            var icon_ac1d4d12a75f1d81ff7a99c7c33d4b0a = L.AwesomeMarkers.icon(
+            var icon_0f521d9c10a2fc3ec4a5bd8fbb213b92 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -278,34 +278,34 @@
             );
         
     
-        var popup_55e0f68a42217691baf0c2ee1b5ba38d = L.popup({
+        var popup_0886f1e2f741b782b38c5d29c10037c3 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_3ec448f2ea71147bbcde9a9d2eff2123 = $(`<div id="html_3ec448f2ea71147bbcde9a9d2eff2123" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Tokyo Haneda Airport (Smart)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 5</div>         <div style="margin-bottom: 8px;"><b>Location:</b> Japan</div>     <div style="margin-bottom: 8px;"><b>Smart Technologies:</b> Automated check-in kiosks, biometric authentication, AI-driven customer service</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Uses facial recognition for expedited security checks. AI-driven systems provide real-time flight information and personalized travel recommendations.</div>     </div>     </div>`)[0];
-                popup_55e0f68a42217691baf0c2ee1b5ba38d.setContent(html_3ec448f2ea71147bbcde9a9d2eff2123);
+                var html_75bc92722660296525d934cf22a6712a = $(`<div id="html_75bc92722660296525d934cf22a6712a" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Tokyo Haneda Airport (Smart)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 5</div>         <div style="margin-bottom: 8px;"><b>Location:</b> Japan</div>     <div style="margin-bottom: 8px;"><b>Smart Technologies:</b> Automated check-in kiosks, biometric authentication, AI-driven customer service</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Uses facial recognition for expedited security checks. AI-driven systems provide real-time flight information and personalized travel recommendations.</div>     </div>     </div>`)[0];
+                popup_0886f1e2f741b782b38c5d29c10037c3.setContent(html_75bc92722660296525d934cf22a6712a);
             
         
 
-        marker_558721036b97702c5ffe4eba6cdcc082.bindPopup(popup_55e0f68a42217691baf0c2ee1b5ba38d)
+        marker_d0a22fdc7f8cce56ac1cf0ae7ecadf90.bindPopup(popup_0886f1e2f741b782b38c5d29c10037c3)
         ;
 
         
     
     
-                marker_558721036b97702c5ffe4eba6cdcc082.setIcon(icon_ac1d4d12a75f1d81ff7a99c7c33d4b0a);
+                marker_d0a22fdc7f8cce56ac1cf0ae7ecadf90.setIcon(icon_0f521d9c10a2fc3ec4a5bd8fbb213b92);
             
     
-            var marker_a097d5475e1485056ed44860c68ba2d6 = L.marker(
+            var marker_e98546b2b410a755255fb7c2b3e6a289 = L.marker(
                 [48.3538, 11.7861],
                 {
 }
-            ).addTo(map_4e384bca41f78e7c59eac54d5dc9efcd);
+            ).addTo(map_fff5ca13165734f47bb0dcbc1ceb2084);
         
     
-            var icon_a0f00fa8db061d7b49af0ab4fe11db75 = L.AwesomeMarkers.icon(
+            var icon_ac7e67a19d8abe63075139549a4c0f9e = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -316,34 +316,34 @@
             );
         
     
-        var popup_d976265c2eb5f770d7b8e15422fca2a4 = L.popup({
+        var popup_8b20d5c13bbfb7e1e25b59de52afd883 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_242acb03089737a2af0b139ba3777067 = $(`<div id="html_242acb03089737a2af0b139ba3777067" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Munich Airport (Smart)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 6</div>         <div style="margin-bottom: 8px;"><b>Location:</b> Germany</div>     <div style="margin-bottom: 8px;"><b>Smart Technologies:</b> Smart parking management systems, real-time data sharing, automated baggage handling</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Employs AI for predictive maintenance of infrastructure and equipment. Intelligent parking systems optimize space utilization and reduce congestion.</div>     </div>     </div>`)[0];
-                popup_d976265c2eb5f770d7b8e15422fca2a4.setContent(html_242acb03089737a2af0b139ba3777067);
+                var html_7899fd6a11e24e877e80053c33985705 = $(`<div id="html_7899fd6a11e24e877e80053c33985705" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Munich Airport (Smart)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 6</div>         <div style="margin-bottom: 8px;"><b>Location:</b> Germany</div>     <div style="margin-bottom: 8px;"><b>Smart Technologies:</b> Smart parking management systems, real-time data sharing, automated baggage handling</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Employs AI for predictive maintenance of infrastructure and equipment. Intelligent parking systems optimize space utilization and reduce congestion.</div>     </div>     </div>`)[0];
+                popup_8b20d5c13bbfb7e1e25b59de52afd883.setContent(html_7899fd6a11e24e877e80053c33985705);
             
         
 
-        marker_a097d5475e1485056ed44860c68ba2d6.bindPopup(popup_d976265c2eb5f770d7b8e15422fca2a4)
+        marker_e98546b2b410a755255fb7c2b3e6a289.bindPopup(popup_8b20d5c13bbfb7e1e25b59de52afd883)
         ;
 
         
     
     
-                marker_a097d5475e1485056ed44860c68ba2d6.setIcon(icon_a0f00fa8db061d7b49af0ab4fe11db75);
+                marker_e98546b2b410a755255fb7c2b3e6a289.setIcon(icon_ac7e67a19d8abe63075139549a4c0f9e);
             
     
-            var marker_b2c2ca4bc213799ac576c4ae11ba86ef = L.marker(
+            var marker_551ffa807c19e1cf534d44ddf39a3bdd = L.marker(
                 [37.6152, -122.391],
                 {
 }
-            ).addTo(map_4e384bca41f78e7c59eac54d5dc9efcd);
+            ).addTo(map_fff5ca13165734f47bb0dcbc1ceb2084);
         
     
-            var icon_226c4e0080994d4ff4bbdf8e1fc1c789 = L.AwesomeMarkers.icon(
+            var icon_4c8224e74a442de51a6c04030db125cb = L.AwesomeMarkers.icon(
                 {
   "markerColor": "blue",
   "iconColor": "white",
@@ -354,34 +354,34 @@
             );
         
     
-        var popup_6d75d7ee183f214b9671e7435ba89c39 = L.popup({
+        var popup_504e5e8784326f273a5927bf0e0c6013 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_20e4c616a2c291ed1e0d6c2e98656851 = $(`<div id="html_20e4c616a2c291ed1e0d6c2e98656851" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">San Francisco International Airport (Smart)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 7</div>         <div style="margin-bottom: 8px;"><b>Location:</b> USA</div>     <div style="margin-bottom: 8px;"><b>Smart Technologies:</b> Automated check-in kiosks, smart baggage handling, AI-driven customer service</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Deploys AI chatbots and virtual assistants for real-time flight updates and personalized recommendations. Smart baggage handling systems reduce lost luggage incidents.</div>     </div>     </div>`)[0];
-                popup_6d75d7ee183f214b9671e7435ba89c39.setContent(html_20e4c616a2c291ed1e0d6c2e98656851);
+                var html_28bdf9ee7a1ad58451a55e596f3ac13b = $(`<div id="html_28bdf9ee7a1ad58451a55e596f3ac13b" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">San Francisco International Airport (Smart)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 7</div>         <div style="margin-bottom: 8px;"><b>Location:</b> USA</div>     <div style="margin-bottom: 8px;"><b>Smart Technologies:</b> Automated check-in kiosks, smart baggage handling, AI-driven customer service</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Deploys AI chatbots and virtual assistants for real-time flight updates and personalized recommendations. Smart baggage handling systems reduce lost luggage incidents.</div>     </div>     </div>`)[0];
+                popup_504e5e8784326f273a5927bf0e0c6013.setContent(html_28bdf9ee7a1ad58451a55e596f3ac13b);
             
         
 
-        marker_b2c2ca4bc213799ac576c4ae11ba86ef.bindPopup(popup_6d75d7ee183f214b9671e7435ba89c39)
+        marker_551ffa807c19e1cf534d44ddf39a3bdd.bindPopup(popup_504e5e8784326f273a5927bf0e0c6013)
         ;
 
         
     
     
-                marker_b2c2ca4bc213799ac576c4ae11ba86ef.setIcon(icon_226c4e0080994d4ff4bbdf8e1fc1c789);
+                marker_551ffa807c19e1cf534d44ddf39a3bdd.setIcon(icon_4c8224e74a442de51a6c04030db125cb);
             
     
-            var marker_947ddb839a36cc6605f36c12ca6ccc97 = L.marker(
+            var marker_a028e232c228caa23512c8d0a96b30af = L.marker(
                 [39.8561, -104.6737],
                 {
 }
-            ).addTo(map_4e384bca41f78e7c59eac54d5dc9efcd);
+            ).addTo(map_fff5ca13165734f47bb0dcbc1ceb2084);
         
     
-            var icon_a3fb5721db2d8408ef2fa38feb40e87d = L.AwesomeMarkers.icon(
+            var icon_7a8a6fe4d8a6abaec2f6f059729bbb90 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -392,34 +392,34 @@
             );
         
     
-        var popup_f4bdc4793ba6b6dc58360ddcf923bd3e = L.popup({
+        var popup_82c32d701fcaf9d3cd4860b3d52db414 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_f1c1264b1530f6cff68a65ea1a1ea7d5 = $(`<div id="html_f1c1264b1530f6cff68a65ea1a1ea7d5" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Denver International Airport (Sustainable)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 1</div>         <div style="margin-bottom: 8px;"><b>Location:</b> United States</div>     <div style="margin-bottom: 8px;"><b>Sustainable Elements:</b> Largest solar power farm, energy-efficient technologies</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Hosts one of the world's largest solar arrays, spanning over 150 acres, generating significant renewable energy. Implements a state-of-the-art deicing fluid recycling system capturing 70% of applied fluid.</div>     </div>     </div>`)[0];
-                popup_f4bdc4793ba6b6dc58360ddcf923bd3e.setContent(html_f1c1264b1530f6cff68a65ea1a1ea7d5);
+                var html_fc377633d4ee5d02fdf918b1e62c9609 = $(`<div id="html_fc377633d4ee5d02fdf918b1e62c9609" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Denver International Airport (Sustainable)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 1</div>         <div style="margin-bottom: 8px;"><b>Location:</b> United States</div>     <div style="margin-bottom: 8px;"><b>Sustainable Elements:</b> Largest solar power farm, energy-efficient technologies</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Hosts one of the world's largest solar arrays, spanning over 150 acres, generating significant renewable energy. Implements a state-of-the-art deicing fluid recycling system capturing 70% of applied fluid.</div>     </div>     </div>`)[0];
+                popup_82c32d701fcaf9d3cd4860b3d52db414.setContent(html_fc377633d4ee5d02fdf918b1e62c9609);
             
         
 
-        marker_947ddb839a36cc6605f36c12ca6ccc97.bindPopup(popup_f4bdc4793ba6b6dc58360ddcf923bd3e)
+        marker_a028e232c228caa23512c8d0a96b30af.bindPopup(popup_82c32d701fcaf9d3cd4860b3d52db414)
         ;
 
         
     
     
-                marker_947ddb839a36cc6605f36c12ca6ccc97.setIcon(icon_a3fb5721db2d8408ef2fa38feb40e87d);
+                marker_a028e232c228caa23512c8d0a96b30af.setIcon(icon_7a8a6fe4d8a6abaec2f6f059729bbb90);
             
     
-            var marker_445523bae3812a88496dd160616c52ee = L.marker(
+            var marker_516428f696d9000308110ba0f34798a6 = L.marker(
                 [59.6519, 17.9186],
                 {
 }
-            ).addTo(map_4e384bca41f78e7c59eac54d5dc9efcd);
+            ).addTo(map_fff5ca13165734f47bb0dcbc1ceb2084);
         
     
-            var icon_9871198c55fa69ace98ab490ab7b26da = L.AwesomeMarkers.icon(
+            var icon_c81f0a9c8dec965edeb00ff817c32ad8 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -430,34 +430,34 @@
             );
         
     
-        var popup_1b650bcc30641391fcf1a0b2c7f7b71a = L.popup({
+        var popup_bbaed69dc9ba2469f3e137c3483d04cc = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_0c2782a0077b1013df5e2bad44c56fe0 = $(`<div id="html_0c2782a0077b1013df5e2bad44c56fe0" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Stockholm Arlanda Airport (Sustainable)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 2</div>         <div style="margin-bottom: 8px;"><b>Location:</b> Sweden</div>     <div style="margin-bottom: 8px;"><b>Sustainable Elements:</b> Energy-efficient lighting, waste reduction programs</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Utilizes intelligent lighting systems that adjust based on occupancy and natural light, reducing energy consumption. Robust recycling programs divert significant waste from landfills.</div>     </div>     </div>`)[0];
-                popup_1b650bcc30641391fcf1a0b2c7f7b71a.setContent(html_0c2782a0077b1013df5e2bad44c56fe0);
+                var html_763765ad4c98e59046886d56d28821d6 = $(`<div id="html_763765ad4c98e59046886d56d28821d6" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Stockholm Arlanda Airport (Sustainable)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 2</div>         <div style="margin-bottom: 8px;"><b>Location:</b> Sweden</div>     <div style="margin-bottom: 8px;"><b>Sustainable Elements:</b> Energy-efficient lighting, waste reduction programs</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Utilizes intelligent lighting systems that adjust based on occupancy and natural light, reducing energy consumption. Robust recycling programs divert significant waste from landfills.</div>     </div>     </div>`)[0];
+                popup_bbaed69dc9ba2469f3e137c3483d04cc.setContent(html_763765ad4c98e59046886d56d28821d6);
             
         
 
-        marker_445523bae3812a88496dd160616c52ee.bindPopup(popup_1b650bcc30641391fcf1a0b2c7f7b71a)
+        marker_516428f696d9000308110ba0f34798a6.bindPopup(popup_bbaed69dc9ba2469f3e137c3483d04cc)
         ;
 
         
     
     
-                marker_445523bae3812a88496dd160616c52ee.setIcon(icon_9871198c55fa69ace98ab490ab7b26da);
+                marker_516428f696d9000308110ba0f34798a6.setIcon(icon_c81f0a9c8dec965edeb00ff817c32ad8);
             
     
-            var marker_f623a0876e4e0f3f28dd5b800f681162 = L.marker(
+            var marker_ff929e20d18315a689085fffc862d1f4 = L.marker(
                 [28.5665, 77.1031],
                 {
 }
-            ).addTo(map_4e384bca41f78e7c59eac54d5dc9efcd);
+            ).addTo(map_fff5ca13165734f47bb0dcbc1ceb2084);
         
     
-            var icon_9dd357f967fbbdeb1ae0ad0bf310db16 = L.AwesomeMarkers.icon(
+            var icon_b273d17feaed955e320210dc87dc8293 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -468,34 +468,34 @@
             );
         
     
-        var popup_ea644b7c00ec0486c5c42ccf7514d3f0 = L.popup({
+        var popup_5de7268e81959fb771d884e762b69cdc = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_7be4ccb44094f89bd0f055e944ad00f6 = $(`<div id="html_7be4ccb44094f89bd0f055e944ad00f6" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Indira Gandhi International Airport (Sustainable)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 3</div>         <div style="margin-bottom: 8px;"><b>Location:</b> India</div>     <div style="margin-bottom: 8px;"><b>Sustainable Elements:</b> Green building practices, renewable energy sources</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Adopts green building certifications (e.g., LEED) for terminal construction. Uses renewable energy sources like solar power for terminal operations and implements water conservation measures.</div>     </div>     </div>`)[0];
-                popup_ea644b7c00ec0486c5c42ccf7514d3f0.setContent(html_7be4ccb44094f89bd0f055e944ad00f6);
+                var html_e3c02c6a220fc153c62174a59f0b38d1 = $(`<div id="html_e3c02c6a220fc153c62174a59f0b38d1" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Indira Gandhi International Airport (Sustainable)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 3</div>         <div style="margin-bottom: 8px;"><b>Location:</b> India</div>     <div style="margin-bottom: 8px;"><b>Sustainable Elements:</b> Green building practices, renewable energy sources</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Adopts green building certifications (e.g., LEED) for terminal construction. Uses renewable energy sources like solar power for terminal operations and implements water conservation measures.</div>     </div>     </div>`)[0];
+                popup_5de7268e81959fb771d884e762b69cdc.setContent(html_e3c02c6a220fc153c62174a59f0b38d1);
             
         
 
-        marker_f623a0876e4e0f3f28dd5b800f681162.bindPopup(popup_ea644b7c00ec0486c5c42ccf7514d3f0)
+        marker_ff929e20d18315a689085fffc862d1f4.bindPopup(popup_5de7268e81959fb771d884e762b69cdc)
         ;
 
         
     
     
-                marker_f623a0876e4e0f3f28dd5b800f681162.setIcon(icon_9dd357f967fbbdeb1ae0ad0bf310db16);
+                marker_ff929e20d18315a689085fffc862d1f4.setIcon(icon_b273d17feaed955e320210dc87dc8293);
             
     
-            var marker_f99e63cf4086171772a5af516c02493c = L.marker(
+            var marker_0f63f6be5c4162ad3eadd975e563cf54 = L.marker(
                 [-0.4538, -90.2659],
                 {
 }
-            ).addTo(map_4e384bca41f78e7c59eac54d5dc9efcd);
+            ).addTo(map_fff5ca13165734f47bb0dcbc1ceb2084);
         
     
-            var icon_a9113f82e411523021b80aaa7c5ae6dc = L.AwesomeMarkers.icon(
+            var icon_62c3a3c933aab3849e5494433ee0509e = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -506,34 +506,34 @@
             );
         
     
-        var popup_131583ae963d3de3db1d8de173d55c2a = L.popup({
+        var popup_cdd62f15929c5d0a22dc3f6496896ffb = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_1911161664fccdf57cad8d1871d113fd = $(`<div id="html_1911161664fccdf57cad8d1871d113fd" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Galapagos Ecological Airport (Sustainable)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 4</div>         <div style="margin-bottom: 8px;"><b>Location:</b> Galapagos Islands</div>     <div style="margin-bottom: 8px;"><b>Sustainable Elements:</b> Solar panels, wind power, modular design</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Operates entirely on solar and wind power, achieving carbon neutrality. Modular design minimizes environmental impact during construction.</div>     </div>     </div>`)[0];
-                popup_131583ae963d3de3db1d8de173d55c2a.setContent(html_1911161664fccdf57cad8d1871d113fd);
+                var html_19780ddccbb9ff4c2e633a3b8f26cf27 = $(`<div id="html_19780ddccbb9ff4c2e633a3b8f26cf27" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Galapagos Ecological Airport (Sustainable)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 4</div>         <div style="margin-bottom: 8px;"><b>Location:</b> Galapagos Islands</div>     <div style="margin-bottom: 8px;"><b>Sustainable Elements:</b> Solar panels, wind power, modular design</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Operates entirely on solar and wind power, achieving carbon neutrality. Modular design minimizes environmental impact during construction.</div>     </div>     </div>`)[0];
+                popup_cdd62f15929c5d0a22dc3f6496896ffb.setContent(html_19780ddccbb9ff4c2e633a3b8f26cf27);
             
         
 
-        marker_f99e63cf4086171772a5af516c02493c.bindPopup(popup_131583ae963d3de3db1d8de173d55c2a)
+        marker_0f63f6be5c4162ad3eadd975e563cf54.bindPopup(popup_cdd62f15929c5d0a22dc3f6496896ffb)
         ;
 
         
     
     
-                marker_f99e63cf4086171772a5af516c02493c.setIcon(icon_a9113f82e411523021b80aaa7c5ae6dc);
+                marker_0f63f6be5c4162ad3eadd975e563cf54.setIcon(icon_62c3a3c933aab3849e5494433ee0509e);
             
     
-            var marker_e34881ad3204bd2a416186a462b5667d = L.marker(
+            var marker_4f836908a3bd296098d58e87a39b1b3c = L.marker(
                 [60.1939, 11.1004],
                 {
 }
-            ).addTo(map_4e384bca41f78e7c59eac54d5dc9efcd);
+            ).addTo(map_fff5ca13165734f47bb0dcbc1ceb2084);
         
     
-            var icon_3d4a8bca825be0430409259bc9bff5ac = L.AwesomeMarkers.icon(
+            var icon_3f13eaaf0782acf28ed4a5e5105dd951 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -544,34 +544,34 @@
             );
         
     
-        var popup_809da6b062bf9dbc56dc396e35f7bb22 = L.popup({
+        var popup_95ed23d53f906a44cad2dd080c4baa30 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_cb61b4718b80913ad73c61d834d9e425 = $(`<div id="html_cb61b4718b80913ad73c61d834d9e425" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Oslo Airport (Sustainable)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 5</div>         <div style="margin-bottom: 8px;"><b>Location:</b> Norway</div>     <div style="margin-bottom: 8px;"><b>Sustainable Elements:</b> Renewable energy adoption, sustainable practices</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Relies heavily on renewable energy sources like hydropower. Implements AI-optimized HVAC systems to minimize energy consumption.</div>     </div>     </div>`)[0];
-                popup_809da6b062bf9dbc56dc396e35f7bb22.setContent(html_cb61b4718b80913ad73c61d834d9e425);
+                var html_aa4a5d5c5c5df29df904c33c682fe4b6 = $(`<div id="html_aa4a5d5c5c5df29df904c33c682fe4b6" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Oslo Airport (Sustainable)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 5</div>         <div style="margin-bottom: 8px;"><b>Location:</b> Norway</div>     <div style="margin-bottom: 8px;"><b>Sustainable Elements:</b> Renewable energy adoption, sustainable practices</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Relies heavily on renewable energy sources like hydropower. Implements AI-optimized HVAC systems to minimize energy consumption.</div>     </div>     </div>`)[0];
+                popup_95ed23d53f906a44cad2dd080c4baa30.setContent(html_aa4a5d5c5c5df29df904c33c682fe4b6);
             
         
 
-        marker_e34881ad3204bd2a416186a462b5667d.bindPopup(popup_809da6b062bf9dbc56dc396e35f7bb22)
+        marker_4f836908a3bd296098d58e87a39b1b3c.bindPopup(popup_95ed23d53f906a44cad2dd080c4baa30)
         ;
 
         
     
     
-                marker_e34881ad3204bd2a416186a462b5667d.setIcon(icon_3d4a8bca825be0430409259bc9bff5ac);
+                marker_4f836908a3bd296098d58e87a39b1b3c.setIcon(icon_3f13eaaf0782acf28ed4a5e5105dd951);
             
     
-            var marker_070cfce80d95d9f92c5c5ade5405f315 = L.marker(
+            var marker_8ef7e4d3a516019ccf58221e8564f37b = L.marker(
                 [42.3643, -71.0052],
                 {
 }
-            ).addTo(map_4e384bca41f78e7c59eac54d5dc9efcd);
+            ).addTo(map_fff5ca13165734f47bb0dcbc1ceb2084);
         
     
-            var icon_0422114334c908b329bdc6d66500dac9 = L.AwesomeMarkers.icon(
+            var icon_0af3b221b7dc609e1e4eb4f960581cc4 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -582,34 +582,34 @@
             );
         
     
-        var popup_cc7f9fe2ccbd777ef9490d1ddaceb390 = L.popup({
+        var popup_275e7af76b839876c05f2a6427c33659 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_33c69246e3e5ded3e1ed93f80e48dd39 = $(`<div id="html_33c69246e3e5ded3e1ed93f80e48dd39" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Boston Logan International Airport (Sustainable)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 6</div>         <div style="margin-bottom: 8px;"><b>Location:</b> USA</div>     <div style="margin-bottom: 8px;"><b>Sustainable Elements:</b> Energy-efficient lighting, waste reduction programs</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Implements rainwater harvesting systems and low-flow fixtures to reduce water usage. Focuses on waste diversion through comprehensive recycling programs.</div>     </div>     </div>`)[0];
-                popup_cc7f9fe2ccbd777ef9490d1ddaceb390.setContent(html_33c69246e3e5ded3e1ed93f80e48dd39);
+                var html_612b91e367c4aa594406b8ae96904fab = $(`<div id="html_612b91e367c4aa594406b8ae96904fab" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Boston Logan International Airport (Sustainable)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 6</div>         <div style="margin-bottom: 8px;"><b>Location:</b> USA</div>     <div style="margin-bottom: 8px;"><b>Sustainable Elements:</b> Energy-efficient lighting, waste reduction programs</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Implements rainwater harvesting systems and low-flow fixtures to reduce water usage. Focuses on waste diversion through comprehensive recycling programs.</div>     </div>     </div>`)[0];
+                popup_275e7af76b839876c05f2a6427c33659.setContent(html_612b91e367c4aa594406b8ae96904fab);
             
         
 
-        marker_070cfce80d95d9f92c5c5ade5405f315.bindPopup(popup_cc7f9fe2ccbd777ef9490d1ddaceb390)
+        marker_8ef7e4d3a516019ccf58221e8564f37b.bindPopup(popup_275e7af76b839876c05f2a6427c33659)
         ;
 
         
     
     
-                marker_070cfce80d95d9f92c5c5ade5405f315.setIcon(icon_0422114334c908b329bdc6d66500dac9);
+                marker_8ef7e4d3a516019ccf58221e8564f37b.setIcon(icon_0af3b221b7dc609e1e4eb4f960581cc4);
             
     
-            var marker_db94c5bf94d0c5d2d59115edbea8e007 = L.marker(
+            var marker_0f7061b8fd92ccf878f9f8861edde4be = L.marker(
                 [32.7336, -117.1897],
                 {
 }
-            ).addTo(map_4e384bca41f78e7c59eac54d5dc9efcd);
+            ).addTo(map_fff5ca13165734f47bb0dcbc1ceb2084);
         
     
-            var icon_6e29a9f277f3e65c0295c33c7daa8160 = L.AwesomeMarkers.icon(
+            var icon_4913e7a6b750a3deee5095864af88ca0 = L.AwesomeMarkers.icon(
                 {
   "markerColor": "green",
   "iconColor": "white",
@@ -620,34 +620,34 @@
             );
         
     
-        var popup_5d4b0b3964824e0febf0e3f95c2f0d26 = L.popup({
+        var popup_73cee66ef118525589790c0dbcc25412 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_5d66e11d293193fda26755f0b5df02f5 = $(`<div id="html_5d66e11d293193fda26755f0b5df02f5" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">San Diego International Airport (Sustainable)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 7</div>         <div style="margin-bottom: 8px;"><b>Location:</b> USA</div>     <div style="margin-bottom: 8px;"><b>Sustainable Elements:</b> Energy-efficient technologies, waste reduction programs</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Uses energy-efficient lighting and HVAC systems. Implements waste reduction programs targeting zero waste to landfill.</div>     </div>     </div>`)[0];
-                popup_5d4b0b3964824e0febf0e3f95c2f0d26.setContent(html_5d66e11d293193fda26755f0b5df02f5);
+                var html_5fe41b4ae93473540c90df9536a772aa = $(`<div id="html_5fe41b4ae93473540c90df9536a772aa" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">San Diego International Airport (Sustainable)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 7</div>         <div style="margin-bottom: 8px;"><b>Location:</b> USA</div>     <div style="margin-bottom: 8px;"><b>Sustainable Elements:</b> Energy-efficient technologies, waste reduction programs</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Uses energy-efficient lighting and HVAC systems. Implements waste reduction programs targeting zero waste to landfill.</div>     </div>     </div>`)[0];
+                popup_73cee66ef118525589790c0dbcc25412.setContent(html_5fe41b4ae93473540c90df9536a772aa);
             
         
 
-        marker_db94c5bf94d0c5d2d59115edbea8e007.bindPopup(popup_5d4b0b3964824e0febf0e3f95c2f0d26)
+        marker_0f7061b8fd92ccf878f9f8861edde4be.bindPopup(popup_73cee66ef118525589790c0dbcc25412)
         ;
 
         
     
     
-                marker_db94c5bf94d0c5d2d59115edbea8e007.setIcon(icon_6e29a9f277f3e65c0295c33c7daa8160);
+                marker_0f7061b8fd92ccf878f9f8861edde4be.setIcon(icon_4913e7a6b750a3deee5095864af88ca0);
             
     
-            var marker_7507a66e36324fec288ba497d5e9eb07 = L.marker(
+            var marker_1211e26ca21a6786fb89aae9118492ed = L.marker(
                 [1.3644, 103.9915],
                 {
 }
-            ).addTo(map_4e384bca41f78e7c59eac54d5dc9efcd);
+            ).addTo(map_fff5ca13165734f47bb0dcbc1ceb2084);
         
     
-            var icon_e7fe1e6f6b3d4aed4dcf4c38a6eafc68 = L.AwesomeMarkers.icon(
+            var icon_b09f79b6a32630db89329d2bf2cc7bcf = L.AwesomeMarkers.icon(
                 {
   "markerColor": "purple",
   "iconColor": "white",
@@ -658,34 +658,34 @@
             );
         
     
-        var popup_753721812c397c8aa7a088e0bd22dff5 = L.popup({
+        var popup_9eed1b4fda9eb266070c9ce1f2f7df03 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_e1a3eaeaa5800e1c83ed51787e113aab = $(`<div id="html_e1a3eaeaa5800e1c83ed51787e113aab" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Singapore Changi Airport (Hybrid)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 1</div>         <div style="margin-bottom: 8px;"><b>Location:</b> Singapore</div>     <div style="margin-bottom: 8px;"><b>Smart Technologies:</b> Biometric authentication, automated baggage handling, AI-driven customer service solutions, real-time data sharing, Blockchain technologies</div><div style="margin-bottom: 8px;"><b>Sustainable Elements:</b> Solar panels, energy-efficient lighting, water conservation measures, recycling programs</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Features the Jewel Changi with sustainable design elements like rainwater harvesting and green spaces. Achieves high sustainability ratings through comprehensive waste management.</div>     </div>     </div>`)[0];
-                popup_753721812c397c8aa7a088e0bd22dff5.setContent(html_e1a3eaeaa5800e1c83ed51787e113aab);
+                var html_2f07cc9e95e61078e03e3030aad8c917 = $(`<div id="html_2f07cc9e95e61078e03e3030aad8c917" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Singapore Changi Airport (Hybrid)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 1</div>         <div style="margin-bottom: 8px;"><b>Location:</b> Singapore</div>     <div style="margin-bottom: 8px;"><b>Smart Technologies:</b> Biometric authentication, automated baggage handling, AI-driven customer service solutions, real-time data sharing, Blockchain technologies</div><div style="margin-bottom: 8px;"><b>Sustainable Elements:</b> Solar panels, energy-efficient lighting, water conservation measures, recycling programs</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Features the Jewel Changi with sustainable design elements like rainwater harvesting and green spaces. Achieves high sustainability ratings through comprehensive waste management.</div>     </div>     </div>`)[0];
+                popup_9eed1b4fda9eb266070c9ce1f2f7df03.setContent(html_2f07cc9e95e61078e03e3030aad8c917);
             
         
 
-        marker_7507a66e36324fec288ba497d5e9eb07.bindPopup(popup_753721812c397c8aa7a088e0bd22dff5)
+        marker_1211e26ca21a6786fb89aae9118492ed.bindPopup(popup_9eed1b4fda9eb266070c9ce1f2f7df03)
         ;
 
         
     
     
-                marker_7507a66e36324fec288ba497d5e9eb07.setIcon(icon_e7fe1e6f6b3d4aed4dcf4c38a6eafc68);
+                marker_1211e26ca21a6786fb89aae9118492ed.setIcon(icon_b09f79b6a32630db89329d2bf2cc7bcf);
             
     
-            var marker_c34766d05c214a66c2c4c85f75e7db6d = L.marker(
+            var marker_4d14231b6c547d6729f9fe6debe992d4 = L.marker(
                 [25.2528, 55.3644],
                 {
 }
-            ).addTo(map_4e384bca41f78e7c59eac54d5dc9efcd);
+            ).addTo(map_fff5ca13165734f47bb0dcbc1ceb2084);
         
     
-            var icon_cdc5e3049ae584a73ed881ee9c0bb138 = L.AwesomeMarkers.icon(
+            var icon_dbee11809fd679237ae81af4e28b852b = L.AwesomeMarkers.icon(
                 {
   "markerColor": "purple",
   "iconColor": "white",
@@ -696,34 +696,34 @@
             );
         
     
-        var popup_cb47687f47b57c717feff60714ee5183 = L.popup({
+        var popup_e90702603192845b346ecdf120500213 = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_3fc5a3b60616eaf857383589db1f1627 = $(`<div id="html_3fc5a3b60616eaf857383589db1f1627" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Dubai International Airport (Hybrid)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 2</div>         <div style="margin-bottom: 8px;"><b>Location:</b> UAE</div>     <div style="margin-bottom: 8px;"><b>Smart Technologies:</b> AI-driven customer service, automated processes, real-time data sharing, ‘Smart Corridor’ project, IoT</div><div style="margin-bottom: 8px;"><b>Sustainable Elements:</b> Flow arrestors, electric cars, robust recycling program</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Implements a comprehensive waste diversion program aiming for zero waste to landfill. Uses electric vehicles for ground transportation.</div>     </div>     </div>`)[0];
-                popup_cb47687f47b57c717feff60714ee5183.setContent(html_3fc5a3b60616eaf857383589db1f1627);
+                var html_368209e6c16895e55907bdb35d986a28 = $(`<div id="html_368209e6c16895e55907bdb35d986a28" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Dubai International Airport (Hybrid)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 2</div>         <div style="margin-bottom: 8px;"><b>Location:</b> UAE</div>     <div style="margin-bottom: 8px;"><b>Smart Technologies:</b> AI-driven customer service, automated processes, real-time data sharing, ‘Smart Corridor’ project, IoT</div><div style="margin-bottom: 8px;"><b>Sustainable Elements:</b> Flow arrestors, electric cars, robust recycling program</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Implements a comprehensive waste diversion program aiming for zero waste to landfill. Uses electric vehicles for ground transportation.</div>     </div>     </div>`)[0];
+                popup_e90702603192845b346ecdf120500213.setContent(html_368209e6c16895e55907bdb35d986a28);
             
         
 
-        marker_c34766d05c214a66c2c4c85f75e7db6d.bindPopup(popup_cb47687f47b57c717feff60714ee5183)
+        marker_4d14231b6c547d6729f9fe6debe992d4.bindPopup(popup_e90702603192845b346ecdf120500213)
         ;
 
         
     
     
-                marker_c34766d05c214a66c2c4c85f75e7db6d.setIcon(icon_cdc5e3049ae584a73ed881ee9c0bb138);
+                marker_4d14231b6c547d6729f9fe6debe992d4.setIcon(icon_dbee11809fd679237ae81af4e28b852b);
             
     
-            var marker_d5567b21682a9bb86886e2ae6027eea3 = L.marker(
+            var marker_096c45978f9e91f1efdb114bc9a6b722 = L.marker(
                 [47.4647, 8.5492],
                 {
 }
-            ).addTo(map_4e384bca41f78e7c59eac54d5dc9efcd);
+            ).addTo(map_fff5ca13165734f47bb0dcbc1ceb2084);
         
     
-            var icon_a4164f8b8aa92fd3098c78597e57fde5 = L.AwesomeMarkers.icon(
+            var icon_144c3521e6c8a291e82703b71d87b36a = L.AwesomeMarkers.icon(
                 {
   "markerColor": "purple",
   "iconColor": "white",
@@ -734,78 +734,24 @@
             );
         
     
-        var popup_ac7eef349c69f2f3e109d82217d0244b = L.popup({
+        var popup_f717448f772eb83dfa2b49f20740865e = L.popup({
   "maxWidth": 350,
 });
 
         
             
-                var html_1eb189ffb0808f08ef0fd9561a3c5c90 = $(`<div id="html_1eb189ffb0808f08ef0fd9561a3c5c90" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Zurich Airport (Hybrid)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 3</div>         <div style="margin-bottom: 8px;"><b>Location:</b> Switzerland</div>     <div style="margin-bottom: 8px;"><b>Smart Technologies:</b> Digital services, mobile apps for flight tracking, automated baggage handling</div><div style="margin-bottom: 8px;"><b>Sustainable Elements:</b> Energy-efficient technologies, waste reduction programs, waste water from de-icing</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Utilizes geothermal energy for heating and cooling. Implements waste reduction programs alongside digital services for operational efficiency.</div>     </div>     </div>`)[0];
-                popup_ac7eef349c69f2f3e109d82217d0244b.setContent(html_1eb189ffb0808f08ef0fd9561a3c5c90);
+                var html_892e64925ed1d6688b7d596d9a32acd1 = $(`<div id="html_892e64925ed1d6688b7d596d9a32acd1" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; font-size: 12px; width: 300px; line-height: 1.5;">         <h4 style="margin-bottom: 10px;">Zurich Airport (Hybrid)</h4>         <div style="margin-bottom: 8px;"><b>Rank:</b> 3</div>         <div style="margin-bottom: 8px;"><b>Location:</b> Switzerland</div>     <div style="margin-bottom: 8px;"><b>Smart Technologies:</b> Digital services, mobile apps for flight tracking, automated baggage handling</div><div style="margin-bottom: 8px;"><b>Sustainable Elements:</b> Energy-efficient technologies, waste reduction programs, waste water from de-icing</div>         <div style="margin-bottom: 8px;"><b>Additional Details:</b> Utilizes geothermal energy for heating and cooling. Implements waste reduction programs alongside digital services for operational efficiency.</div>     </div>     </div>`)[0];
+                popup_f717448f772eb83dfa2b49f20740865e.setContent(html_892e64925ed1d6688b7d596d9a32acd1);
             
         
 
-        marker_d5567b21682a9bb86886e2ae6027eea3.bindPopup(popup_ac7eef349c69f2f3e109d82217d0244b)
+        marker_096c45978f9e91f1efdb114bc9a6b722.bindPopup(popup_f717448f772eb83dfa2b49f20740865e)
         ;
 
         
     
     
-                marker_d5567b21682a9bb86886e2ae6027eea3.setIcon(icon_a4164f8b8aa92fd3098c78597e57fde5);
-            
-    
-            tile_layer_70b4eb45e10be00db3c4eaaefcf61787.addTo(map_4e384bca41f78e7c59eac54d5dc9efcd);
-        
-    
-                marker_be5aaeef59dae720291f8a0053f7d7ca.setIcon(icon_c9aae2dca2cc9cef5a478cba800f28a0);
-            
-    
-                marker_de5107ef9559c6a36e3dcd65f076c26f.setIcon(icon_15718f429a0629c8e1c7a99dcebd948f);
-            
-    
-                marker_ac7893e874c40bc7ce669f1f88bd4c0d.setIcon(icon_09c270a063f6bd70a43d31a9a7787651);
-            
-    
-                marker_266bb5d1e385d43b75594fcc4ce69de1.setIcon(icon_74089159d18af117fc24c9486987fa1f);
-            
-    
-                marker_558721036b97702c5ffe4eba6cdcc082.setIcon(icon_ac1d4d12a75f1d81ff7a99c7c33d4b0a);
-            
-    
-                marker_a097d5475e1485056ed44860c68ba2d6.setIcon(icon_a0f00fa8db061d7b49af0ab4fe11db75);
-            
-    
-                marker_b2c2ca4bc213799ac576c4ae11ba86ef.setIcon(icon_226c4e0080994d4ff4bbdf8e1fc1c789);
-            
-    
-                marker_947ddb839a36cc6605f36c12ca6ccc97.setIcon(icon_a3fb5721db2d8408ef2fa38feb40e87d);
-            
-    
-                marker_445523bae3812a88496dd160616c52ee.setIcon(icon_9871198c55fa69ace98ab490ab7b26da);
-            
-    
-                marker_f623a0876e4e0f3f28dd5b800f681162.setIcon(icon_9dd357f967fbbdeb1ae0ad0bf310db16);
-            
-    
-                marker_f99e63cf4086171772a5af516c02493c.setIcon(icon_a9113f82e411523021b80aaa7c5ae6dc);
-            
-    
-                marker_e34881ad3204bd2a416186a462b5667d.setIcon(icon_3d4a8bca825be0430409259bc9bff5ac);
-            
-    
-                marker_070cfce80d95d9f92c5c5ade5405f315.setIcon(icon_0422114334c908b329bdc6d66500dac9);
-            
-    
-                marker_db94c5bf94d0c5d2d59115edbea8e007.setIcon(icon_6e29a9f277f3e65c0295c33c7daa8160);
-            
-    
-                marker_7507a66e36324fec288ba497d5e9eb07.setIcon(icon_e7fe1e6f6b3d4aed4dcf4c38a6eafc68);
-            
-    
-                marker_c34766d05c214a66c2c4c85f75e7db6d.setIcon(icon_cdc5e3049ae584a73ed881ee9c0bb138);
-            
-    
-                marker_d5567b21682a9bb86886e2ae6027eea3.setIcon(icon_a4164f8b8aa92fd3098c78597e57fde5);
+                marker_096c45978f9e91f1efdb114bc9a6b722.setIcon(icon_144c3521e6c8a291e82703b71d87b36a);
             
 </script>
 </html>
